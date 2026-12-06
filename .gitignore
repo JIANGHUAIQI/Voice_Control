@@ -1,0 +1,8 @@
+.deps/
+.reference-eartrumpet/
+__pycache__/
+*.pyc
+.venv/
+.idea/
+data/
+startup-error.log

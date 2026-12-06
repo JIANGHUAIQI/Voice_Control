@@ -1,0 +1,4 @@
+pycaw>=20260927
+psutil>=7.0
+pystray>=0.19.5
+Pillow>=10
